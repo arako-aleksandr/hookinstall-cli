@@ -1,0 +1,14 @@
+{
+  "name": "hookinstall-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Install versioned git hooks by copying scripts and setting modes.",
+  "author": "Logan Dawson",
+  "bin": {
+    "hookinstall": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  }
+}
